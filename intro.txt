@@ -1,0 +1,45 @@
+| TypeScript                           | Zod                              |
+| ------------------------------------ | -------------------------------- |
+| Compile time check                   | Runtime check                    |
+| Developer ke code ko check karta hai | User ke input ko check karta hai |
+| Browser/Node me remove ho jata hai   | Runtime pe chalta hai            |
+| API request validate nahi kar sakta  | API request validate karta hai   |
+| Interface/type banata hai            | Validation rules banata hai      |
+
+next js is an edge time framework
+
+phle humne model likha 
+then schema mein zod wala kaam 
+phr db connect kiya
+
+
+// Lec 04 signup **
+code should effectively handles both scenarios of registering a new user and updating an existing but unverified user account with a new password and verification code
+we are using resend email for sending mails here
+email hamesha async hote h
+If existingUserByEmail EXISTS THEN
+    IF existingUserByEmail.isVerified THEN
+        success: false;
+    ELSE
+        // save the updated user
+    END IF
+ELSE
+    //Create a new user with the provided details
+    //save the new user
+END IF
+
+
+//hum jb bhi api bnate h hume sbse phle dbConnect krna padta h
+
+
+Zod-->Browser ka security guard.
+Mongoose-->Database ka security guard.
+
+
+//***AUTH.js
+sbse phle run this command npm install next-auth
+then make a folder structure api/auth/[...nextauth] and inside this 2 files that we make always options.ts  route.ts
+
+
+// To integrate open API
+npm install ai openai
